@@ -1,0 +1,12 @@
+C:\Users\ASUS\source\repos\CinemaApp\CinemaApp.DAL\bin\Debug\net10.0\CinemaApp.DAL.deps.json
+C:\Users\ASUS\source\repos\CinemaApp\CinemaApp.DAL\bin\Debug\net10.0\CinemaApp.DAL.dll
+C:\Users\ASUS\source\repos\CinemaApp\CinemaApp.DAL\bin\Debug\net10.0\CinemaApp.DAL.pdb
+C:\Users\ASUS\source\repos\CinemaApp\CinemaApp.DAL\obj\Debug\net10.0\CinemaApp.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\source\repos\CinemaApp\CinemaApp.DAL\obj\Debug\net10.0\CinemaApp.DAL.AssemblyInfoInputs.cache
+C:\Users\ASUS\source\repos\CinemaApp\CinemaApp.DAL\obj\Debug\net10.0\CinemaApp.DAL.AssemblyInfo.cs
+C:\Users\ASUS\source\repos\CinemaApp\CinemaApp.DAL\obj\Debug\net10.0\CinemaApp.DAL.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\source\repos\CinemaApp\CinemaApp.DAL\obj\Debug\net10.0\CinemaApp.DAL.dll
+C:\Users\ASUS\source\repos\CinemaApp\CinemaApp.DAL\obj\Debug\net10.0\refint\CinemaApp.DAL.dll
+C:\Users\ASUS\source\repos\CinemaApp\CinemaApp.DAL\obj\Debug\net10.0\CinemaApp.DAL.pdb
+C:\Users\ASUS\source\repos\CinemaApp\CinemaApp.DAL\obj\Debug\net10.0\ref\CinemaApp.DAL.dll
+C:\Users\ASUS\source\repos\CinemaApp\CinemaApp.DAL\obj\Debug\net10.0\CinemaAp.709B5FA0.Up2Date
